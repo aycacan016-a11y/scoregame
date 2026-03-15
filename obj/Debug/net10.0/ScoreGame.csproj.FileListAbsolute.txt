@@ -1,0 +1,4 @@
+C:\Users\Ayça\ScoreGame\obj\Debug\net10.0\ScoreGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayça\ScoreGame\obj\Debug\net10.0\ScoreGame.AssemblyInfoInputs.cache
+C:\Users\Ayça\ScoreGame\obj\Debug\net10.0\ScoreGame.AssemblyInfo.cs
+C:\Users\Ayça\ScoreGame\obj\Debug\net10.0\ScoreGame.csproj.CoreCompileInputs.cache
